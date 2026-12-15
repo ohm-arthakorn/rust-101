@@ -5,3 +5,7 @@ version = 4
 [[package]]
 name = "l01-variables"
 version = "0.1.0"
+
+[[package]]
+name = "l02-functions"
+version = "0.1.0"

@@ -16,7 +16,7 @@ fn main() {
     let c = hypot(3.0, 4.0);
     let c2 = hypot(1.0, 1.0);
     println!("c = {:.1}", c);
-    println!("c2 = {:.4}", c2);
+    println!("c2 = {}", c2);
 }
 
 // fn five() -> i32 {

@@ -13,3 +13,7 @@ version = "0.1.0"
 [[package]]
 name = "l03-numbers"
 version = "0.1.0"
+
+[[package]]
+name = "l04-cosine"
+version = "0.1.0"
